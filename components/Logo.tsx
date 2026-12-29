@@ -3,7 +3,7 @@ import Link from 'next/link';
 import s from '../styles/Logo.module.css';
 export default function Logo() {
   return (
-    <Link href="/" className={s.wrap}>
+    <Link href="/" className={s.wrap} aria-label="Gematria Home">
       <span className={s.mark}>ℵ</span>
       <span className={s.text}>Gematria</span>
     </Link>
