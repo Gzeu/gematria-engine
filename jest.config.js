@@ -7,5 +7,13 @@ const config = {
   },
   testMatch: ['**/__tests__/**/*.test.ts'],
   collectCoverageFrom: ['lib/**/*.ts', 'pages/api/**/*.ts'],
+  coverageThreshold: {
+    global: {
+      branches: 0,
+      functions: 0,
+      lines: 0,
+      statements: 0,
+    },
+  },
 };
 module.exports = config;
