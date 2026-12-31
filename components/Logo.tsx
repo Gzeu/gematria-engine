@@ -6,7 +6,7 @@ export default function Logo() {
   return (
     <Link href="/" className={s.wrap} aria-label="Gematria Home">
       <span className={s.mark} aria-hidden="true">ℵ</span>
-      <span className={s.text}>Gematria</span>
+      <span className={s.text} aria-hidden="true">Gematria</span>
     </Link>
   );
 }
