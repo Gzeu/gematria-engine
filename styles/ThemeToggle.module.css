@@ -6,5 +6,6 @@
   border:1px solid var(--bd);
   transition:all var(--mid) var(--ease);
   cursor:pointer;
+  background:transparent;
 }
 .btn:hover { color:var(--ct); background:var(--cb); border-color:var(--bdh); }
